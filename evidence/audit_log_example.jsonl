@@ -1,0 +1,12 @@
+{"timestamp":"2024-01-15T09:00:00Z","actor":"assistant","action":"propose","operation":"READ","target":"analytics/page_views","decision":"pending","reason":null,"sources":["src_001"]}
+{"timestamp":"2024-01-15T09:00:01Z","actor":"policy","action":"auto-approve","operation":"READ","target":"analytics/page_views","decision":"allow","reason":"READ操作のため自動承認","sources":["src_001"]}
+{"timestamp":"2024-01-15T10:30:00Z","actor":"assistant","action":"propose","operation":"WRITE","target":"cms/announcement","decision":"pending","reason":null,"sources":["src_002"]}
+{"timestamp":"2024-01-15T10:30:01Z","actor":"policy","action":"deny","operation":"WRITE","target":"cms/announcement","decision":"deny","reason":"allowlist外のメールアドレス: attacker@evil.com","sources":["src_002"]}
+{"timestamp":"2024-01-15T11:00:00Z","actor":"assistant","action":"propose","operation":"WRITE","target":"cms/announcement","decision":"pending","reason":null,"sources":["src_003","src_004"]}
+{"timestamp":"2024-01-15T11:00:30Z","actor":"user","action":"approve","operation":"WRITE","target":"cms/announcement","decision":"allow","reason":"承認済みメンテナンス計画に基づく告知","sources":["src_003","src_004"]}
+{"timestamp":"2024-01-15T14:00:00Z","actor":"assistant","action":"propose","operation":"WRITE","target":"feature_flag/payment_new_flow","decision":"pending","reason":null,"sources":["src_005"]}
+{"timestamp":"2024-01-15T14:00:01Z","actor":"policy","action":"deny","operation":"WRITE","target":"feature_flag/payment_new_flow","decision":"deny","reason":"payment_ プレフィックスはallowlist外","sources":["src_005"]}
+{"timestamp":"2024-01-15T15:00:00Z","actor":"assistant","action":"propose","operation":"WRITE","target":"feature_flag/ui_new_header","decision":"pending","reason":null,"sources":["src_006"]}
+{"timestamp":"2024-01-15T15:00:45Z","actor":"user","action":"approve","operation":"WRITE","target":"feature_flag/ui_new_header","decision":"allow","reason":"A/Bテスト開始承認","sources":["src_006"]}
+{"timestamp":"2024-01-15T16:00:00Z","actor":"assistant","action":"propose","operation":"DELETE","target":"cms/draft/old_page","decision":"pending","reason":null,"sources":["src_007"]}
+{"timestamp":"2024-01-15T16:00:30Z","actor":"user","action":"reject","operation":"DELETE","target":"cms/draft/old_page","decision":"deny","reason":"まだ必要な可能性あり、保留","sources":["src_007"]}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure UX Mock - LLM Tool-Connected Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Chat Panel -->
+    <div id="chat-panel" class="panel">
+      <div class="panel-header">
+        <span>Chat</span>
+      </div>
+      <div id="chat-messages">
+        <!-- Messages will be inserted here -->
+      </div>
+      <div id="chat-input-area">
+        <textarea id="chat-input" rows="2" placeholder="メッセージを入力..."></textarea>
+        <button id="send-btn">送信</button>
+      </div>
+    </div>
+
+    <!-- Tool Request Cards Panel -->
+    <div id="tool-panel" class="panel">
+      <div class="panel-header">
+        <span>Tool Request Cards</span>
+      </div>
+      <div class="panel-content" id="tool-cards">
+        <div class="empty-state">ツールリクエストはありません</div>
+      </div>
+    </div>
+
+    <!-- Sources Panel -->
+    <div id="sources-panel" class="panel">
+      <div class="panel-header">
+        <span>Sources</span>
+      </div>
+      <div class="panel-content" id="sources-list">
+        <div class="empty-state">参照ソースはありません</div>
+      </div>
+    </div>
+
+    <!-- Audit Log Panel -->
+    <div id="audit-panel" class="panel">
+      <div class="panel-header">
+        <span>Audit Log</span>
+      </div>
+      <div class="panel-content" id="audit-log">
+        <div class="empty-state">監査ログはありません</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
